@@ -1,0 +1,7 @@
+{
+  "name": "ACP Voice Shopper",
+  "description": "A voice-driven shopping assistant implementing a lite Agentic Commerce Protocol using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
